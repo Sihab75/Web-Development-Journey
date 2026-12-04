@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+/HTML/Audio-video&media/251002084_Md._Korimul_Jaman.mp4
